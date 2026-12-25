@@ -3,56 +3,117 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+Applied mathematics researcher specializing in computational and scientific computing. My PhD work integrates machine learning techniques with traditional numerical methods, GPU acceleration, and inverse problems for nonlinear and nonlocal PDE models. Master's degree emphasized numerical modelling and simulation of fluid flow and heat transfer. Extensive experience in computational fluid dynamics, scientific computing, and published research in leading international journals. Proven teaching and mentoring skills.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+# 📚 Education
 
+- **Ph.D. in Mathematics**, The Chinese University of Hong Kong (August 2022 – February 2026)  
+  Thesis: *Numerical and Machine Learning Approaches for Nonlinear and Nonlocal PDE Models: Inverse Problems and GPU Acceleration*  
+  Supervisor: Prof. Jun Zou
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **Master of Philosophy (MPhil) in Mathematics**, Quaid-i-Azam University, Islamabad, Pakistan (September 2018 – September 2020)  
+  Thesis: *Computational Analysis of Time-Dependent Viscous Fluid Flow with Heat Transfer*  
+  Supervisor: Prof. Tasawar Hayat
 
-# 📝 Publications 
+- **Bachelor of Science (BSc) in Mathematics**, Abdul Wali Khan University Mardan, Pakistan (August 2014 – August 2018)  
+  Project: *Solitons in Fiber Optics: Chirped Optical Solitons in Nano Optical Fibers with Dual Power of Nonlinearity*  
+  Supervisor: Prof. Saeed Islam
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+# 🔬 Research Experience
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+- **Visiting PhD Research Scholar**, Department of Computer Science and Engineering, Southern University of Science and Technology (SUSTech), Shenzhen, China (September 2024 – March 2026)  
+  Host Supervisor: Prof. Yu Zhang
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+# 📚 Teaching Experience
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+- **Teaching Assistant**, The Chinese University of Hong Kong (August 2022 – December 2025)
+  - First Term 2022: MATH1520B – University Mathematics for Applications
+  - Second Term 2022: MATH1520C – University Mathematics for Applications
+  - First Term 2023: MATH1510I – Calculus for Engineers
+  - First Term 2023: MATH1020 – General Mathematics
+  - Second Term 2025: MATH15011 – Calculus for Engineers
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+- **Lecturer in Mathematics**, University of Engineering and Technology Mardan, Pakistan (September 2021 – August 2022)
+  - Second Term 2021: Calculus; Linear Algebra; Numerical Analysis
+  - First Term 2022: Multivariable Calculus; Linear Algebra
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **Data Champion for Faculty of Science**, CUHK Library, The Chinese University of Hong Kong (September 2024 – August 2025)
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+# 📝 Publications
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+**Peer-Reviewed Journal Articles**
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+1. **Habib Ullah**, T. Hayat, Salman Ahmad, and Mohammed Sh Alhodaly. Entropy generation and heat transfer analysis in power-law fluid flow: Finite difference method. *International Communications in Heat and Mass Transfer*, 122 (2021): 105111. [Link](https://doi.org/10.1016/j.icheatmasstransfer.2021.105111)
+
+2. T. Hayat, **Habib Ullah**, B. Ahmad, and M. Sh Alhodaly. Heat transfer analysis in convective flow of Jeffrey nanofluid by vertical stretchable cylinder. *International Communications in Heat and Mass Transfer*, 120 (2021): 104965. [Link](https://doi.org/10.1016/j.icheatmasstransfer.2020.104965)
+
+3. **Habib Ullah**, M. Ijaz Khan, and T. Hayat. Modeling and analysis of magneto-Carreau fluid with radiative heat flux: Dual solutions about critical point. *Advances in Mechanical Engineering*, 12, No. 8 (2020): 1687814020945477. [Link](https://doi.org/10.1177/1687814020945477)
+
+4. S. Ahmad, **Habib Ullah**, T. Hayat, and A. Alseadi. Computational analysis of time-dependent viscous fluid flow and heat transfer. *International Journal of Modern Physics B*, 34, no. 13 (2020): 2050141. [Link](https://doi.org/10.1142/S0217979220501416)
+
+5. S. Ahmad, **Habib Ullah**, T. Hayat, M. Sh. Alhodaly. Time-dependent power-law nanofluid with entropy generation. *Physica Scripta*, 96, no. 2 (2020): 025208. [Link](https://doi.org/10.1088/1402-4896/abcc9d)
+
+6. **Habib Ullah**, T. Hayat, Salman Ahmad, M. Sh Alhodaly, and Shaher Momani. Numerical simulation of MHD hybrid nanofluid flow by a stretchable surface. *Chinese Journal of Physics*, 71 (2021): 597–609. [Link](https://doi.org/10.1016/j.cjph.2021.03.017)
+
+7. S. Ahmad, T. Hayat, A. Alseadi, **Habib Ullah**, and F. Shah. Computational modeling and analysis for the effect of magnetic field on rotating stretched disk flow with heat transfer. *Propulsion and Power Research*, 10, no. 1 (2021): 48–57. [Link](https://doi.org/10.1016/j.jppr.2020.11.005)
+
+# 🔍 Research Interests
+
+- Dynamical Systems, Machine Learning, Parallel Computing
+- Finite Difference and Finite Element Methods
+- Computational Fluid Dynamics, Scientific Computing
+- Inverse Problems, Imaging, Optimization Algorithms
+- Physics-Informed Neural Networks (PINNs), GPU Acceleration
+
+# 💻 Technical Skills
+
+- **Programming Languages**: Python, CUDA, C++, MATLAB, Bash/Shell scripting
+- **Machine Learning**: PyTorch, TensorFlow, Neural Networks, Regression, Classification, Data Analysis
+- **Numerical Methods**: Finite Difference, Finite Element, Optimization Algorithms, PINNs
+- **Scientific Computing**: Parallel Computing, High-Performance Computing (HPC), GPU Computing
+- **Software and Tools**: LaTeX, Wolfram Mathematica, SymPy, Git, Overleaf
+- **Mathematical Modelling**: Partial Differential Equations (PDEs), Inverse Problems, CFD
+
+# 🎓 Conferences and Workshops
+
+- **9th International Conference on Intelligent Computing and Virtual and Augmented Reality Simulations**, Aston University, Birmingham, UK (July 2025)  
+  Oral Presentation: *Machine Learning Integration in Scientific Computing*
+
+- **3rd SAIM HK Bilinear Conference**, The Chinese University of Hong Kong (July 2025)  
+  Postgraduate Student Helper
+
+- **15th International Conference on Applied Physics and Mathematics (ICAPM 2025)**, Tokyo, Japan (April 2025)  
+  Poster Presentation: *Numerical and Machine Learning Approaches for Nonlinear PDEs*
+
+- **Faculty Postgraduate Seminar**, The Education University of Hong Kong (November 2024)  
+  Participant
+
+- **2nd SAIM HK Bilinear Conference**, The Chinese University of Hong Kong (July 2023)  
+  Postgraduate Student Helper
+
+- **Fluid Mechanics and Environmental Science Conference**, Quaid-i-Azam University, Islamabad, Pakistan (December 2021)  
+  Participant
+
+# 🏆 Scholarships and Awards
+
+- Reaching Out Award, HKSAR Government Scholarship Fund (May 2025)
+- SUSTech Fellowship for Visiting Scholars (September 2024)
+- Vice-Chancellor Scholarship, The Chinese University of Hong Kong (August 2022)
+- Chief Minister’s Scholarship, Khyber Pakhtunkhwa (January 2019)
+- Abdul Wali Khan University Scholarship (August 2015)
+
+# 🎓 Online Courses and Certificates
+
+- **Introduction to Machine Learning** – Duke University  
+  [Certificate](https://www.coursera.org/verify/8CG86CJXR4FV)
+- **COVID-19: Operational Planning Guidelines and COVID-19 Partners Platform** – World Health Organization (WHO)
+- **Daily Study Group: Notebook-Based Workflows for Data Explorations** – Wolfram Alpha
+- Frontier College of Information Technology – Three Months Computer Training
+- Certificate of Teaching (CT)
